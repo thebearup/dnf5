@@ -19,3 +19,7 @@ add_subdirectory("needs_restarting_plugin")
 add_subdirectory("repoclosure_plugin")
 add_subdirectory("reposync_plugin")
 add_subdirectory("repomanage_plugin")
+
+if(WITH_PLUGIN_REPO_SNAPSHOT)
+add_subdirectory("repo_snapshot_plugin")
+endif()

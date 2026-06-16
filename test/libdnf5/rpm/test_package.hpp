@@ -45,6 +45,7 @@ class RpmPackageTest : public BaseTestCase {
     CPPUNIT_TEST(test_get_license);
     CPPUNIT_TEST(test_get_sourcerpm);
     CPPUNIT_TEST(test_get_build_time);
+    CPPUNIT_TEST(test_get_file_time);
     //CPPUNIT_TEST(test_get_build_host);
     CPPUNIT_TEST(test_get_packager);
     CPPUNIT_TEST(test_get_vendor);
@@ -96,6 +97,7 @@ public:
     void test_get_license();
     void test_get_sourcerpm();
     void test_get_build_time();
+    void test_get_file_time();
     //void test_get_build_host();
     void test_get_packager();
     void test_get_vendor();
